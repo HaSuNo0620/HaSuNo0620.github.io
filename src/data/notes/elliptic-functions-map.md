@@ -66,11 +66,11 @@ $$
 
 例えば $k=\sqrt3/2$、$\phi=\pi/4$ では
 
-$
+$$
 u=F(\pi/4,k),\qquad
 \operatorname{sn}u=\operatorname{cn}u=\frac1{\sqrt2},
 \qquad \operatorname{dn}u=\sqrt{\frac58}.
-$
+$$
 
 この点では $ds/d\phi=2\sqrt{5/8}$ だが、$d\phi/du=\sqrt{5/8}$ である。弧長と新変数 $u$ が異なることを具体的に確認できる。
 
@@ -261,7 +261,7 @@ $$
 
 ## 7. 複素関数への接続
 
-Jacobi関数を複素変数へ拡張すると、実周期とは独立なもう一つの周期が現れる。周期格子から直接関数を構成する方法は [因数分解から楕円関数へ](/notes/elliptic-factorization/) で、二つの構成の対応と退化極限は [楕円関数の統一](/notes/elliptic-unification/) で扱う。
+Jacobi関数を複素変数へ拡張すると、実周期とは独立なもう一つの周期が現れる。周期格子から直接関数を構成する方法は [周期格子から楕円関数へ](/notes/elliptic-period-lattice/) で、二つの構成の対応と退化極限は [楕円関数の統一](/notes/elliptic-unification/) で扱う。
 
 ## 参考文献
 

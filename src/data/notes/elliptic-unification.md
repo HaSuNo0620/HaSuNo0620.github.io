@@ -12,7 +12,7 @@ status: growing
 
 Jacobi関数とWeierstrass関数を結ぶ変数変換を求め、複素周期と代数曲線上の積分の関係を調べる。
 
-前提となる構成は [円から楕円関数へ](/notes/elliptic-functions-map/) と [因数分解から楕円関数へ](/notes/elliptic-factorization/) に譲る。
+前提となる構成は [円から楕円関数へ](/notes/elliptic-functions-map/) と [周期格子から楕円関数へ](/notes/elliptic-period-lattice/) と [楕円関数の代数的構造](/notes/elliptic-algebraic-structure/) に譲る。
 
 ## 1. 二つの微分方程式
 
@@ -78,18 +78,18 @@ $$
 
 具体的に $g_2=4,\ g_3=0$ とすると、三次式は $4(x-1)x(x+1)$ である。従って $e_1=1,\ e_2=0,\ e_3=-1$、$A=2$、$k=1/\sqrt2$ となり、
 
-$
+$$
 \wp(z;4,0)=-1+\frac{2}{\operatorname{sn}^2(\sqrt2 z,1/\sqrt2)}.
-$
+$$
 
 第2節で求めたレムニスケート関数の式を二乗して逆数を取ると、
 
-$
+$$
 \frac1{\operatorname{sl}^2z}
 =\frac{2\operatorname{dn}^2(\sqrt2 z,k)}
 {\operatorname{sn}^2(\sqrt2 z,k)}
 =\frac2{\operatorname{sn}^2(\sqrt2 z,k)}-1.
-$
+$$
 
 同じ $\wp$ がGaussとJacobiの双方から得られる。
 
@@ -112,15 +112,15 @@ $$
 
 この例では $k=k'=1/\sqrt2$ なので $K=K'$ である。従って
 
-$
+$$
 \omega_1=\sqrt2 K,\qquad \omega_2=i\sqrt2 K.
-$
+$$
 
 $K(1/\sqrt2)\simeq1.854075$ より、周期格子は一辺約 $2.622058$ の正方格子になる。レムニスケートの弧長 $\ell=K/\sqrt2$ を用いれば $\omega_1=2\ell,\ \omega_2=2i\ell$ とも表せる。
 
 ## 5. 代数曲線と複素トーラス
 
-因数分解から得たWeierstrass関数は
+周期格子から得たWeierstrass関数は
 
 $$
 (\wp')^2=4\wp^3-g_2\wp-g_3
