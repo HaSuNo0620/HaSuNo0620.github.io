@@ -28,5 +28,11 @@ jobs:
         run: npm test
       - name: Astro type check
         run: npx astro check
+      - name: Setup Python
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Install figure generation dependencies
+        run: python -m pip install numpy scipy matplotlib sympy
       - name: Build site
         run: npm run build
